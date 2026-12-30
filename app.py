@@ -38,7 +38,7 @@ st.markdown(
 
 @st.cache_resource
 def load_model():
-    return joblib.load("diamond_price_model.pkl")
+    return joblib.load("diamond_price_model .pkl")
 
 
 model = load_model()
